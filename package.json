@@ -1,0 +1,25 @@
+{
+  "name": "hookharbor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A reliable webhook capture, delivery, retry, and replay platform.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace=@hookharbor/api",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1"
+  },
+  "allowScripts": {
+    "@types/node@26.1.1": true
+  }
+}
